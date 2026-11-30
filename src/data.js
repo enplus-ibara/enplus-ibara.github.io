@@ -36,7 +36,7 @@ export const events = [
     ],
     open: true,
     apply: true,
-    formUrl: 'https://script.google.com/macros/s/AKfycbz9ldLbnVkMjPEDdAqxRhXr7VljOktwgAOFF4YbS0QWaOkQmP98JyctNo44lfcAq93G/exec',
+    formUrl: 'https://raindog2000-star.github.io/enplus-tarot/',
     button: '占いを予約する',
   },
 ]
